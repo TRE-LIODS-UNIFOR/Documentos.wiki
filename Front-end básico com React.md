@@ -1,3 +1,6 @@
+# Objetivo
+Esse front-end servirá para fazer requisições para a API construída no projeto [Como criar uma API com Flask](/Como%20criar%20uma%20API%20com%20Flask.md)
+
 # Criando um projeto React com Vite
 
 1. Comece criando um novo projeto Vite:
