@@ -32,6 +32,7 @@ Para esse projeto será necessário incluir as seguintes dependencias no require
 flask
 python-dotenv
 psycopg2-binary
+flask_cors
 ```
 (Basta copiar exatamente como o exemplo acima e colar no arquivo)
 
