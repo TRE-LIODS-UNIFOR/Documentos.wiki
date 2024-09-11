@@ -82,4 +82,4 @@ Para mais informações, veja a seção de Referências Adicionais.
 
 # Referências Adicionais
 
--   [Anonimização de Dados](assets/Anonimiza%C3%A7%C3%A3o%20de%20Dados.pdf)
+-   [Anonimização de Dados](https://github.com/TRE-LIODS-UNIFOR/Documentos/wiki/assets/Anonimiza%C3%A7%C3%A3o%20de%20Dados.pdf)
