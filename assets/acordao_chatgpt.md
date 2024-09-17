@@ -1,3 +1,7 @@
+# Acórdão ChatGPT
+
+Esse documento é parte da documentação do projeto LLaMa 3.1 com LangChain.
+
 # TRE-CE
 
 ## Acórdão
