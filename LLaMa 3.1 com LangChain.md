@@ -26,22 +26,9 @@ Me baseei em um projeto open source que encontrei em minhas pesquisas. O projeto
 
 <center>
 
-```mermaid
-info
-```
-
-```mermaid
-graph TD;
-    A(Carregar documentos para a memória) --> B(Separar documentos em chunks);
-    B --> C(Transformar conteúdo em Tokens de contexto);
-    C --> D(Armazenar tokens de contexto);
-    D --> E(Criar um recuperador de contexto);
-    E --> F(Criar uma cadeia de prompts);
-    F --> G(Executar cadeia de prompts para gerar um resultado);
-```
+![](assets/fluxograma_rag.png)
 
 </center>
-<br>
 
 Como anteriormente estudei a simplificação de documentos com o ChatGPT, decidi usar o novo estudo nessa mesma aplicação, a fim de poder comparar os resultados. E aqui está uma comparação:
 
