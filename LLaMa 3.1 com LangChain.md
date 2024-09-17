@@ -28,13 +28,15 @@ Me baseei em um projeto open source que encontrei em minhas pesquisas. O projeto
 
 ```mermaid
 flowchart TD
-    A(Carregar documentos para a memória com um DocumentLoader) -->
-    B(Separar documentos em chunks com um TextSplitter) -->
-    C(Transformar conteúdo em Tokens de contexto com um modelo embarcado) -->
-    D(Armazenar tokens de contexto em um Vectorstore) -->
-    E("Fornecer um recuperador de contexto (Retriever) ao LLM") -->
-    F(Criar uma cadeia de prompts) -->
+    A(Carregar documentos para a memória com um DocumentLoader)
+    B(Separar documentos em chunks com um TextSplitter)
+    C(Transformar conteúdo em Tokens de contexto com um modelo embarcado)
+    D(Armazenar tokens de contexto em um Vectorstore)
+    E("Fornecer um recuperador de contexto (Retriever) ao LLM")
+    F(Criar uma cadeia de prompts)
     G(Executar cadeia de prompts para gerar um resultado)
+
+    A --> B --> C --> D --> E --> F --> G
 ```
 
 </center>
