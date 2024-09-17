@@ -44,7 +44,7 @@ flowchart TD
 
 Como anteriormente estudei a simplificação de documentos com o ChatGPT, decidi usar o novo estudo nessa mesma aplicação, a fim de poder comparar os resultados. E aqui está uma comparação:
 
--   **ChatGPT**: [Acórdão Simplificado](assets/acordao_chatgpt.md)
--   **LLaMa 3.1**: [Acórdão Simplificado](assets/acordao_llama31.md)
+-   **ChatGPT**: [Acórdão Simplificado](acordao_chatgpt.md)
+-   **LLaMa 3.1**: [Acórdão Simplificado](acordao_llama31.md)
 
 O principal diferencial do LLaMa 3.1 é que, por ser um modelo open source, há muitas possibilidades a mais quando comparado ao ChatGPT, que é closed source e pago.
